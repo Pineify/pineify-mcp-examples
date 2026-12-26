@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "pineify": {
+      "url": "https://agents.pineify.app/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_PINEIFY_MCP_TOKEN"
+      }
+    }
+  }
+}

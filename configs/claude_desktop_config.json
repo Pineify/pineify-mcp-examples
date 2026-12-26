@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "pineify": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://agents.pineify.app/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_PINEIFY_MCP_TOKEN"
+      ]
+    }
+  }
+}
